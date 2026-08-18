@@ -1,0 +1,38 @@
+**Database Name: attendancemsystem**
+
+**Recommended PHP Version 5.6 and Newer**
+
+
+**Admin Login Details**
+
+Email   : admin@gmail.com
+Password: Password@123
+
+**Teachers Login Details**
+
+Email   : shahin.hirani123@gmail.com
+Password: 8999752744
+
+Email   : sapnanarwade04@gmail.com
+Password: 8080849386
+
+Email   : pallavidakhore@gmail.com
+Password: 9561112232
+
+Email   : kawthekarsanchi@gmail.com
+Password: 8888339481
+
+Email   : jojarenirmitee@gmail.com
+Password: 9890894167
+
+Email   : rajanforhelp@gmail.com
+Password: 9923439120
+
+Email   : pallavibhalerao6@gmail.com
+Password: 9823300120
+
+Email   : abhijeetghodake123@gmail.com
+Password: 8180040900
+
+Email   : poojarupeshgandhi@gmail.com
+Password: 8956746040
