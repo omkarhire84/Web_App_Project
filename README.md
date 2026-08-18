@@ -1,3 +1,101 @@
+# 🎓 SAMS — Student Attendance Management System
+
+> A full-featured, role-based attendance management platform built for **Deogiri Institute of Technology and Management Studies (DITMS)** — designed to replace manual attendance registers with a fast, transparent, and reliable digital system.
+
+---
+
+## 📌 Why This Project?
+
+Colleges still track attendance on paper — registers get lost, percentages are miscalculated, and students only find out they're short on attendance right before exams. **SAMS** solves this by giving admins, class teachers, and the institute a single source of truth for attendance, updated daily and accessible from anywhere.
+
+---
+
+## ✨ Key Features
+
+### 🔐 Role-Based Access
+- **Admin Panel** — full control over classes, sub-classes, teachers, students, and sessions
+- **Class Teacher Panel** — scoped access to only their assigned class and students
+
+### 🏫 Academic Structure Management
+- Create and manage **Classes** (BCA, BCS, BBA)
+- Create **Sub-Classes** (1st, 2nd, 3rd Year) under each class
+- Manage **Session & Term** cycles with an activation toggle
+
+### 👨‍🏫 Teacher & Student Management
+- Onboard class teachers with class/sub-class assignment
+- Bulk-manage students (640+ records handled smoothly) with admission numbers, class, and sub-class mapping
+
+### ✅ Smart Attendance Marking
+- One-click checkbox interface to mark attendance for an entire class in seconds
+- "Select All" / "Deselect All" for faster daily entry
+- Prevents duplicate entries for the same date
+
+### 📊 Attendance Insights & Reports
+- View **day-wise class attendance** with Present/Absent status
+- Individual **student attendance history** with live percentage tracking
+- Downloadable **Today / Weekly / Monthly** attendance reports
+
+### 🌐 Public-Facing Institute Website
+- Integrated college homepage with admissions, examination, and scholarship info
+- Notices, announcements, and placement partner showcase
+- Separate login gateways for University/College and Admin
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Backend | PHP |
+| Frontend | HTML, CSS, JavaScript |
+| Styling | Custom CSS + Bootstrap-style components |
+| Database | MySQL |
+
+---
+
+## 📈 Project Snapshot
+
+- **640+** student records managed
+- **9** sub-classes across **3** programs (BCA, BCS, BBA)
+- **9** class teachers onboarded
+- Live attendance percentage tracking per student
+
+---
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/<your-username>/<repo-name>.git
+cd <repo-name>
+# Import the provided SQL file into your MySQL server
+# Configure database credentials in the config file
+# Run on a local server (XAMPP/WAMP) or deploy to your host
+```
+
+Login as **Admin** to set up classes, sub-classes, and teachers, or log in as a **Class Teacher** to start taking daily attendance.
+
+---
+
+## 🔮 Roadmap
+
+- [ ] SMS/Email alerts for low attendance
+- [ ] Parent login portal
+- [ ] Biometric/QR-based attendance
+- [ ] Analytics dashboard with attendance trends over time
+
+---
+
+## 👥 Contributors
+
+Built and maintained by **Omkar Hire**.
+
+---
+
+## 📄 License
+
+This project is open for educational and institutional use. Feel free to fork and adapt it for your own college's needs.
+
+
 <img width="1889" height="753" alt="Screenshot 2025-03-10 150158" src="https://github.com/user-attachments/assets/61f3e7e5-0ea8-4fef-9e46-2ec536edc295" />
 <img width="1919" height="912" alt="Screenshot 2025-03-10 150353" src="https://github.com/user-attachments/assets/57a5a4f6-10d2-40bf-a6cd-ac942a7d8864" />
 <img width="1919" height="909" alt="Screenshot 2025-03-10 150435" src="https://github.com/user-attachments/assets/77e4fc79-dcc5-422a-b51a-099537573a57" />
